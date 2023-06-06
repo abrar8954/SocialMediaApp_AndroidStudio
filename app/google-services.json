@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "586940477312",
+    "firebase_url": "https://tinyfdatabase-97c1d-default-rtdb.firebaseio.com",
+    "project_id": "tinyfdatabase-97c1d",
+    "storage_bucket": "tinyfdatabase-97c1d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:586940477312:android:c6b1f22ad27a7762191b65",
+        "android_client_info": {
+          "package_name": "com.abrarsardarservices.tiny"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "586940477312-9va4kj8nmk1algo3m8fgk5qak7g4iuvp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxCzSML_isvii-cNP1VNN-m59ptQiGuDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "586940477312-9va4kj8nmk1algo3m8fgk5qak7g4iuvp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

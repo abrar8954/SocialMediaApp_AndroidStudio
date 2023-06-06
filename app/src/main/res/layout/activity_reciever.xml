@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/connecting_gradient"
+    tools:context=".RecieverActivity">
+
+
+
+<!--    <com.airbnb.lottie.LottieAnimationView-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:lottie_autoPlay="true"-->
+<!--        app:lottie_loop="true">-->
+
+<!--    </com.airbnb.lottie.LottieAnimationView>-->
+
+<!--    <com.mikhaellopez.circularimageview.CircularImageView-->
+<!--        android:id="@+id/profile"-->
+<!--        android:layout_width="115dp"-->
+<!--        android:layout_height="115dp"-->
+<!--        android:src="@drawable/demo_user"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.52" />-->
+
+
+    <!--    <RelativeLayout-->
+    <!--        android:id="@+id/inputLayout"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_alignParentBottom="true"-->
+    <!--        android:layout_margin="16dp"-->
+    <!--        android:visibility="visible"-->
+    <!--        app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--        app:layout_constraintEnd_toEndOf="parent"-->
+    <!--        app:layout_constraintStart_toStartOf="parent">-->
+
+    <!--        <EditText-->
+    <!--            android:id="@+id/friendNameEdit"-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_toStartOf="@id/callBtn"-->
+    <!--            android:hint="Who do you want to call?" />-->
+
+
+    <!--        <Button-->
+    <!--            android:id="@+id/callBtn"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_alignParentEnd="true"-->
+    <!--            android:text="call" />-->
+
+    <!--    </RelativeLayout>-->
+
+
+        <ImageView
+            android:id="@+id/imageView10"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            app:layout_constraintBottom_toTopOf="@+id/ivCallReject"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/user" />
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/ivCallPIckup"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_marginEnd="55dp"
+            android:layout_marginBottom="40dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"
+            app:srcCompat="@drawable/telephone"/>
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/ivCallReject"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_marginStart="55dp"
+            android:layout_marginBottom="40dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"
+            app:srcCompat="@drawable/btn_endcall_normal"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--<ImageView-->
+    <!--android:id="@+id/ivCallPIckup"-->
+    <!--android:layout_width="50dp"-->
+    <!--android:layout_height="50dp"-->
+    <!--android:layout_marginEnd="55dp"-->
+    <!--android:layout_marginBottom="40dp"-->
+    <!--android:tint="@color/teal_700"-->
+    <!--app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--app:layout_constraintEnd_toEndOf="parent"-->
+    <!--app:srcCompat="@drawable/pickcall" />-->
+
+
+    <!--<ImageView-->
+    <!--android:id="@+id/ivCallReject"-->
+    <!--android:layout_width="50dp"-->
+    <!--android:layout_height="50dp"-->
+    <!--android:layout_marginStart="55dp"-->
+    <!--android:layout_marginBottom="40dp"-->
+    <!--app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--app:layout_constraintStart_toStartOf="parent"-->
+    <!--app:srcCompat="@drawable/rejectcall" />-->
